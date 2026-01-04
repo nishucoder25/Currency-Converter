@@ -1,0 +1,153 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #181818;
+}
+.container{
+    background-color: white;
+    padding: 3rem;
+    border-radius: 2rem;
+    height: 55vh;
+    width: 38vw;
+}
+
+form{
+    margin: 2rem 0 2rem 0;
+}
+.form{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+form select,button,input{
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 0.75rem;
+}
+form input{
+    border: 1px solid lightgrey;
+    padding-left: 8px;
+    font-size: 1rem;
+    height: 2rem;
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+.dropdown{
+    font-size: 1.1rem;
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 2rem 0 2rem 0;
+}
+.arrow{
+    font-size: 1.5rem;
+    margin: 1rem 0 1rem 0;
+}
+.selectcontainer img{
+    max-width: 4rem;
+    border-radius: 1rem;
+}
+.selectcontainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 16rem;
+    border-radius: 0.5rem;
+    border: 1px solid lightgrey;
+}
+.selectcontainer select{
+    font-size: 1rem;
+    width: 10rem;
+}
+.msg{
+    margin: 1rem 0 1rem 0;
+}
+form button{
+    height: 2.5rem;
+    background-color: #af4d98;
+    color: #fff;
+    border: 3px solid purple;
+    font-size: 1.10rem;
+    cursor: pointer;
+}
+.lastmsg{
+    justify-content: center;
+    align-items: center;
+    margin-left: 5rem;
+}
+.final{
+    margin-left: 7rem;
+    margin-top: 15px;
+}
+.finalamt{
+    margin-left: 9rem;
+    margin-top: 4px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .container {
+        width: 90vw;
+        padding: 1rem;
+        height: auto;
+        min-height: 80vh;
+    }
+    
+    .dropdown {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .selectcontainer {
+        width: 100%;
+        justify-content: flex-start;
+    }
+    
+    .selectcontainer select {
+        width: calc(100% - 5rem);
+        margin-left: 0.5rem;
+    }
+    
+    .selectcontainer img {
+        max-width: 3rem;
+    }
+    
+    .arrow {
+        transform: rotate(90deg);
+        margin: 0.5rem 0;
+    }
+    
+    .msg {
+        text-align: center;
+        font-size: 0.9rem;
+    }
+    
+    form button {
+        font-size: 1rem;
+        height: 2.5rem;
+    }
+    
+    .lastmsg {
+        margin-left: 0;
+        text-align: center;
+    }
+    
+    .final, .finalamt {
+        margin-left: 0;
+        margin-top: 0.5rem;
+    }
+}
